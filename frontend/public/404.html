@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>RdsRoyal</title>
+    <script>
+      try {
+        sessionStorage.setItem(
+          'rdsroyal_spa_redirect',
+          location.pathname + location.search + location.hash
+        );
+      } catch (e) {}
+      location.replace('/');
+    </script>
+  </head>
+  <body></body>
+</html>

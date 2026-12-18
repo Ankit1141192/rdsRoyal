@@ -1,0 +1,61 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Fira Sans', system-ui, sans-serif; background: #fff; color: #111; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; background: none; border: 0; cursor: pointer; color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid #f5b301; outline-offset: 2px; }
+
+.topbar {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
+  padding: 6px 5%; color: #fff;
+  background: linear-gradient(90deg, #3279d0, #2c6dbd 15%, #235ba4 25%, #1d4a89 35%, #152b52 45%, #142340 55%, #151c31 65%, #151a28);
+}
+.topbar-links, .topbar-info { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.topbar-info img { width: 20px; height: 20px; vertical-align: -4px; }
+
+.navbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 6px 3%; border-bottom: 2px solid #777;
+}
+.logo img { display: block; height: 44px; width: auto; }
+.nav-actions { display: flex; align-items: center; gap: clamp(10px, 3vw, 36px); font-size: 1.2rem; }
+.nav-actions button { display: flex; align-items: center; gap: 6px; transition: transform .2s; }
+.nav-actions button:hover { transform: translateY(-3px); }
+.nav-actions img { width: 34px; height: 34px; filter: drop-shadow(0 4px 3px #0003); }
+
+.category {
+  display: flex; justify-content: safe center; gap: clamp(24px, 7vw, 100px);
+  list-style: none; padding: 10px 24px; background: #000; color: #fff;
+  overflow-x: auto; white-space: nowrap; font-size: 1.1rem;
+}
+.category a:hover { color: #f08cc6; }
+
+main { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+
+.carousel-window { overflow: hidden; }
+.carousel-track { display: flex; transition: transform .5s ease; }
+.slide { flex-shrink: 0; padding: 0 8px; }
+.slide figure { position: relative; height: 200px; border-radius: 10px; overflow: hidden; background: #6090f5; }
+.slide img { width: 100%; height: 100%; object-fit: cover; }
+.slide figcaption {
+  position: absolute; inset: auto 0 0; padding: 30px 16px 10px; color: #fff;
+  font-size: 1.2rem; background: linear-gradient(transparent, #000b);
+}
+.dots { display: flex; justify-content: center; gap: 10px; margin: 20px 0 30px; }
+.dots button { width: 10px; height: 10px; border-radius: 50%; background: #bbb; }
+.dots button.active { background: #111; }
+
+.circles { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px 40px; }
+.circle { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.ring {
+  width: 92px; height: 92px; padding: 8px; border-radius: 50%;
+  background: linear-gradient(145deg, #fff8, transparent 45%, #0005), var(--ring);
+  box-shadow: 0 8px 14px #0003; transition: transform .25s;
+}
+.ring > span {
+  display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%;
+  background: #fff; box-shadow: inset 0 4px 8px #0004;
+}
+.ring img { width: 48px; height: 48px; filter: drop-shadow(0 5px 3px #0004); }
+.circle:hover .ring { transform: translateY(-6px) scale(1.06); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

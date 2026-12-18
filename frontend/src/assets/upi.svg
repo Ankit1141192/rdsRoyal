@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="800px" height="800px" viewBox="0 -11 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="69" height="47" rx="5.5" fill="#FFFFFF" stroke="#D9D9D9"/>
+  <g transform="translate(4.9, 0) skewX(-9)">
+    <path d="M10 15H13.4V26.2C13.4 28.2 14.3 29.1 15.8 29.1C17.3 29.1 18.2 28.2 18.2 26.2V15H21.6V26.4C21.6 30.2 19.3 32.3 15.8 32.3C12.3 32.3 10 30.2 10 26.4V15Z" fill="#3D4F60"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M24 15H30.2C33.2 15 35 16.9 35 20.1C35 23.3 33.2 25.2 30.2 25.2H27.4V32H24V15ZM27.4 18V22.2H29.8C31.1 22.2 31.8 21.4 31.8 20.1C31.8 18.8 31.1 18 29.8 18H27.4Z" fill="#3D4F60"/>
+    <path d="M37 15H40.4V32H37V15Z" fill="#3D4F60"/>
+    <polygon points="47.5,14.5 57.5,23.5 47.5,32.5" fill="#098744"/>
+    <polygon points="43,14.5 53,23.5 43,32.5" fill="#F37021"/>
+  </g>
+</svg>
